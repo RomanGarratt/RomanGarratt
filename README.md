@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Roman Garratt. Applied AI, agentic systems, evals and secure deployment. UCF Information Technology, class of 2028. An animated agent loop pauses at an approval gate before it ships." width="100%">
+  <img src="assets/header.svg" alt="Roman Garratt. Applied AI, agentic systems, evals and secure deployment. UCF Information Technology, class of 2028. A live ASCII field drifts behind the name." width="100%">
 </p>
 
 I design and direct AI systems that ask before they act, prove what they claim, and ship only after an independent review has tried to break them.
