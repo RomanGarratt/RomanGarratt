@@ -18,12 +18,15 @@ Information Technology at the University of Central Florida, class of 2028. Foun
 | [approval-gated-actions](https://github.com/RomanGarratt/approval-gated-actions) | An LLM may only suggest an allowlisted action; a person approves with a single use, session bound token; every step lands in a hash chained audit log. 64 case adversarial eval with a naive baseline, 330 tests, mypy strict, standard library only. |
 | [stella-lunar-resident](https://github.com/RomanGarratt/stella-lunar-resident) | A small local LLM agent living on a simulated lunar test site (MuJoCo), with experiments written down and approved before any scored trial, a reported null result, power analysis and a disclosed defect. Runs offline with a deterministic stub model. |
 | [ascii-field](https://github.com/RomanGarratt/ascii-field) | A zero dependency WebGL engine that draws any image, video or shader scene as live text, with seven render modes and a frame budget guard. It powers the entrance of my portfolio. |
+| [data-center-hall-twin](https://github.com/RomanGarratt/data-center-hall-twin) | A data center hall generated in Blender from a rack list, with a local model that answers questions about it and never does the math itself. |
 
-## Also building
+## Built for fun
 
-- **ACCEPT ALL:** a five to seven minute browser game, drawn entirely in live ASCII, about staying the author when a tool keeps offering to decide for you.
-- **Data center hall twin:** a hall generated in Blender from a rack list, with a local model that answers questions about it and never does the math itself.
-- **Stella, live:** the rover above keeps living on a home PC between experiments, with a public feed on my portfolio.
+| Repository | What it is |
+|---|---|
+| [accept-all](https://github.com/RomanGarratt/accept-all) | A five to seven minute browser game, drawn entirely in live ASCII, about staying the author when a tool keeps offering to decide for you. |
+| [dark-seek](https://github.com/RomanGarratt/dark-seek) | Hide and seek with the lights off, seen only through phone cameras and live on the TV. A local model cuts the best moments into a reel to watch together. |
+| [mango](https://github.com/RomanGarratt/mango) | A mind for a small Cozmo robot: he wanders, knows who he is talking to and guards the desk. In simulation, his edge guard took falls from 137 to none over five hours of driving. |
 
 ## Stack
 
