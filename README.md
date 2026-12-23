@@ -26,7 +26,7 @@ Information Technology at the University of Central Florida, class of 2028. Foun
 |---|---|
 | [accept-all](https://github.com/RomanGarratt/accept-all) | A five to seven minute browser game, drawn entirely in live ASCII, about staying the author when a tool keeps offering to decide for you. |
 | [dark-seek](https://github.com/RomanGarratt/dark-seek) | Hide and seek with the lights off, seen only through phone cameras and live on the TV. A local model cuts the best moments into a reel to watch together. |
-| [mango](https://github.com/RomanGarratt/mango) | A mind for a small Cozmo robot: he wanders, knows who he is talking to and guards the desk. In simulation, his edge guard took falls from 137 to none over five hours of driving. |
+| [mango](https://github.com/RomanGarratt/mango) | A mind for a small Cozmo robot: he wanders, talks back and guards the desk. He never falls off it in simulation and still does in real life, which is the part I am working on. |
 
 ## Stack
 
